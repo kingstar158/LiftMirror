@@ -1,0 +1,5 @@
+{
+  "name": "Chronos: The Life Mirror",
+  "description": "A sophisticated life simulator that visualizes your journey across 100 years. It tracks elapsed days, remaining time, and uses AI to provide philosophical insights based on your current life stage.",
+  "requestFramePermissions": []
+}
